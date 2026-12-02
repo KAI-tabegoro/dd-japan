@@ -26,7 +26,14 @@
     "web": "https://aseed-aster.com/",
     "sample": false,
     "kana": "アシードビバレッジプラス",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "アスター",
+      "k": "あすたー",
+      "r": "asutaa"
+     }
+    ]
    },
    "products": [
     {
@@ -454,7 +461,19 @@
     "web": "https://www.kashiwara-wine.com/",
     "sample": false,
     "kana": "カタシモワインフード",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "利果園",
+      "k": "りかえん",
+      "r": "rikaen"
+     },
+     {
+      "n": "カタシモ",
+      "k": "かたしも",
+      "r": "katashimo"
+     }
+    ]
    },
    "products": [
     {
@@ -594,7 +613,19 @@
     "web": "https://www.bungomeijyo.co.jp/",
     "sample": false,
     "kana": "ブンゴメイジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "産声",
+      "k": "うぶごえ",
+      "r": "ubugoe"
+     },
+     {
+      "n": "狩生",
+      "k": "かりう",
+      "r": "kariu"
+     }
+    ]
    },
    "products": [
     {
@@ -737,7 +768,19 @@
     "web": "https://www.umemizuki.co.jp/",
     "sample": false,
     "kana": "マルヤマショクヒン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "梅見月",
+      "k": "うめみづき",
+      "r": "umemizuki"
+     },
+     {
+      "n": "蒼の雫",
+      "k": "あおのしずく",
+      "r": "aonoshizuku"
+     }
+    ]
    },
    "products": [
     {
@@ -840,7 +883,14 @@
     "web": "http://www.yachiya-sake.co.jp/",
     "sample": false,
     "kana": "ヤチヤシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "加賀鶴",
+      "k": "かがつる",
+      "r": "kagatsuru"
+     }
+    ]
    },
    "products": [
     {
@@ -1605,7 +1655,14 @@
     "web": "https://www.tomitsuru.co.jp/",
     "sample": false,
     "kana": "エチシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "富鶴",
+      "k": "とみつる",
+      "r": "tomitsuru"
+     }
+    ]
    },
    "products": [
     {
@@ -1742,7 +1799,19 @@
     "web": "https://www.obisugi.co.jp/",
     "sample": false,
     "kana": "イノウエシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "孤独な天使",
+      "k": "こどくなてんし",
+      "r": "kodokunatenshi"
+     },
+     {
+      "n": "飫肥杉",
+      "k": "おびすぎ",
+      "r": "obisugi"
+     }
+    ]
    },
    "products": [
     {
@@ -1809,7 +1878,19 @@
     "web": "https://www.okuhida-sake.jp/",
     "sample": false,
     "kana": "オクヒダシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "奥飛騨",
+      "k": "おくひだ",
+      "r": "okuhida"
+     },
+     {
+      "n": "初緑",
+      "k": "はつみどり",
+      "r": "hatsumidori"
+     }
+    ]
    },
    "products": [
     {
@@ -2171,7 +2252,19 @@
     "web": "https://www.hanano-shokuhin.jp/",
     "sample": false,
     "kana": "ハナノショクヒン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "蜜柑王国",
+      "k": "みかんおうこく",
+      "r": "mikan'oukoku"
+     },
+     {
+      "n": "オランジュレ",
+      "k": "おらんじゅれ",
+      "r": "oranjure"
+     }
+    ]
    },
    "products": [
     {
@@ -2980,7 +3073,19 @@
     "web": "https://www.kameoka-distillery.com/",
     "sample": false,
     "kana": "カメオカジョウリュウジョ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "古都の煌",
+      "k": "ことのきらめき",
+      "r": "kotonokirameki"
+     },
+     {
+      "n": "ときはいま",
+      "k": "ときはいま",
+      "r": "tokihaima"
+     }
+    ]
    },
    "products": [
     {
@@ -3136,7 +3241,20 @@
     "visit": "",
     "web": "https://www.seawings-group.com/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "海知",
+      "k": "かいち",
+      "r": "kaichi"
+     },
+     {
+      "n": "翼知",
+      "k": "そらち",
+      "r": "sorachi"
+     }
+    ],
+    "kana": "シーウィングス"
    },
    "products": [
     {
@@ -3384,7 +3502,14 @@
     "web": "https://yamayadistillery.com/",
     "sample": false,
     "kana": "ヤマヤジョウリュウジョ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "マサハル",
+      "k": "まさはる",
+      "r": "masaharu"
+     }
+    ]
    },
    "products": [
     {
@@ -3485,7 +3610,29 @@
     "web": "https://www.kikuyasaka.co.jp/",
     "sample": false,
     "kana": "オカダヤホンテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "菊弥栄",
+      "k": "きくやさか",
+      "r": "kikuyasaka"
+     },
+     {
+      "n": "HIKIMI",
+      "k": "ひきみ",
+      "r": "hikimi"
+     },
+     {
+      "n": "森恩",
+      "k": "しんおん",
+      "r": "shin'on"
+     },
+     {
+      "n": "無用の用",
+      "k": "むようのよう",
+      "r": "muyounoyou"
+     }
+    ]
    },
    "products": [
     {
@@ -4155,7 +4302,19 @@
     "web": "https://kakuboshi.mystrikingly.com/",
     "sample": false,
     "kana": "カクボシ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "水鳥記",
+      "k": "みずとりき",
+      "r": "mizutoriki"
+     },
+     {
+      "n": "金紋両國",
+      "k": "きんもんりょうごく",
+      "r": "kinmonryougoku"
+     }
+    ]
    },
    "products": [
     {
@@ -4490,7 +4649,24 @@
     "web": "https://www.kitaya.co.jp/",
     "sample": false,
     "kana": "キタヤ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "喜多屋",
+      "k": "きたや",
+      "r": "kitaya"
+     },
+     {
+      "n": "寒山水",
+      "k": "かんざんすい",
+      "r": "kanzansui"
+     },
+     {
+      "n": "極醸",
+      "k": "ごくじょう",
+      "r": "gokujou"
+     }
+    ]
    },
    "products": [
     {
@@ -4897,7 +5073,24 @@
     "web": "https://www.nihonsyu-nihonjyou.co.jp/",
     "sample": false,
     "kana": "ヨシムラヒデオショウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "日本城",
+      "k": "にほんじょう",
+      "r": "nihonjou"
+     },
+     {
+      "n": "根来桜",
+      "k": "ねごろざくら",
+      "r": "negorozakura"
+     },
+     {
+      "n": "車坂",
+      "k": "くるまざか",
+      "r": "kurumazaka"
+     }
+    ]
    },
    "products": [
     {
@@ -5895,7 +6088,19 @@
     "web": "https://www.hakusan-takasago.jp/",
     "sample": false,
     "kana": "カナヤシュゾウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "金乃澤",
+      "k": "きんのさわ",
+      "r": "kinnosawa"
+     },
+     {
+      "n": "高砂",
+      "k": "たかさご",
+      "r": "takasago"
+     }
+    ]
    },
    "products": [
     {
@@ -6000,7 +6205,14 @@
     "web": "https://awaji-seikaiha.com/kosyunoya/",
     "sample": false,
     "kana": "コシュノヤ",
-    "supType": "商社"
+    "supType": "商社",
+    "brands": [
+     {
+      "n": "INISHIE",
+      "k": "いにしえ",
+      "r": "inishie"
+     }
+    ]
    },
    "products": [
     {
@@ -6131,25 +6343,32 @@
     "city": "久留米市",
     "founded": "",
     "maker": "",
-    "catch": "胡麻祥酎ひとすじ",
-    "intro": "福岡県久留米市田主丸、耳納連山のふもとで胡麻焼酎「紅乙女」を造っています。創業時にフランスから取り寄せたコニャック用の蒸留器が今も残り、限定品に使われています。樫樽や沖縄の素焼き甕で3年、5年、8年とじっくり熟成させるのが特徴です。",
-    "introEn": "At the foot of the Minou mountains in Kurume, Fukuoka, it makes Beniotome sesame shochu. A cognac still imported from France at its founding is still used for limited releases, and spirits rest for three to eight years in oak casks and Okinawan clay pots.",
+    "catch": "洋酒に負けない、香り高い酒を造る",
+    "intro": "ごま焼酎「紅乙女」の里は、福岡県久留米市田主丸町（たぬしまるまち）。豊かな自然と歴史を持ち、フルーツの町としても知られています。蒸留所の背後にそびえる耳納連山からの湧き水は清らかで、酒造りにとても適しています。洋酒の人気が高まった昭和50年代、創業者の林田春野は「誰もが憧れる洋酒に負けない、香り高い酒を造る」ことを目指し、ごまを使った焼酎にたどり着きました。田主丸で生まれたこの類いまれな香りの焼酎は、日本だけでなく世界の人々に愛されています。樫樽や素焼きの甕でじっくり熟成させた酒も手がけています。",
+    "introEn": "Beniotome sesame shochu comes from Tanushimaru in Kurume, Fukuoka, a town rich in nature and history and known for its fruit. Spring water from the Minou Mountains, which rise behind the distillery, is clear and ideal for making fine spirits. In the late 1970s, when Western spirits were growing in popularity, founder Haruno Hayashida set out to \"make a spirit as fragrant as the Western spirits everyone admired,\" and arrived at a shochu made with sesame. Born in Tanushimaru, this shochu with its rare aroma is treasured by people not only in Japan but around the world. The distillery also ages spirits slowly in oak casks and unglazed clay pots.",
     "points": [
-     "胡麻焼酎の蔵",
-     "創業時のフランス製蒸留器",
-     "樽・甕での長期熟成"
+     "ごま焼酎の生みの親",
+     "耳納連山の湧き水",
+     "洋酒に負けない香り"
     ],
     "visit": "",
     "web": "https://beniotome.co.jp/",
     "sample": false,
     "kana": "ベニオトメシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "紅乙女",
+      "k": "べにおとめ",
+      "r": "beniotome"
+     }
+    ]
    },
    "products": [
     {
      "mid": "997",
      "name": "紅乙女KURO25°",
-     "nameEn": "Beniohime KURO 25°",
+     "nameEn": "Beniotome KURO 25°",
      "nameZh": "紅乙女KURO25°",
      "type": "焼酎",
      "cls": "ごま",
@@ -6185,7 +6404,7 @@
     {
      "mid": "998",
      "name": "胡麻祥酎 紅乙女 祥 101",
-     "nameEn": "Goma Shochu Beniohime Sho 101",
+     "nameEn": "Goma Shochu Beniotome Sho 101",
      "nameZh": "胡麻祥酎紅乙女祥101",
      "type": "焼酎",
      "cls": "ごま",
@@ -6404,7 +6623,14 @@
     "web": "https://www.michisakari.com/",
     "sample": false,
     "kana": "ミチサカリ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "三千盛",
+      "k": "みちさかり",
+      "r": "michisakari"
+     }
+    ]
    },
    "products": [
     {
@@ -6504,7 +6730,14 @@
     "web": "https://shoki-bai.co.jp/",
     "sample": false,
     "kana": "ショウキバイ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "勝僖梅",
+      "k": "しょうきばい",
+      "r": "shoukibai"
+     }
+    ]
    },
    "products": [
     {
@@ -6784,8 +7017,15 @@
     "visit": "",
     "web": "https://hyakusyun.myshopify.com/",
     "sample": false,
-    "kana": "シュゾウジョウ",
-    "supType": "メーカー"
+    "kana": "コサカシュゾウジョウ",
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "百春",
+      "k": "ひゃくしゅん",
+      "r": "hyakushun"
+     }
+    ]
    },
    "products": [
     {
@@ -7497,7 +7737,14 @@
     "web": "https://manzairaku.co.jp/",
     "sample": false,
     "kana": "コボリシュゾウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "萬歳楽",
+      "k": "まんざいらく",
+      "r": "manzairaku"
+     }
+    ]
    },
    "products": [
     {
@@ -7998,7 +8245,19 @@
     "web": "https://komeshu.kaitakudan.net/",
     "sample": false,
     "kana": "カミカツカイタクダン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "庵仁",
+      "k": "あんじん",
+      "r": "anjin"
+     },
+     {
+      "n": "茶ぶろく",
+      "k": "ちゃぶろく",
+      "r": "chaburoku"
+     }
+    ]
    },
    "products": [
     {
@@ -8354,7 +8613,19 @@
     "web": "https://www.kotsuzumi.co.jp/",
     "sample": false,
     "kana": "ニシヤマシュゾウジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "小鼓",
+      "k": "こつづみ",
+      "r": "kotsuzumi"
+     },
+     {
+      "n": "路上有花",
+      "k": "ろじょうはなあり",
+      "r": "rojouhanaari"
+     }
+    ]
    },
    "products": [
     {
@@ -8714,7 +8985,14 @@
     "web": "https://nara-izumiya.co.jp/",
     "sample": false,
     "kana": "イズミヤ",
-    "supType": "商社"
+    "supType": "商社",
+    "brands": [
+     {
+      "n": "KAMIKI",
+      "k": "かみき",
+      "r": "kamiki"
+     }
+    ]
    },
    "products": [
     {
@@ -8815,7 +9093,19 @@
     "web": "https://taragawa.co.jp/",
     "sample": false,
     "kana": "タラガワ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "多良川",
+      "k": "たらがわ",
+      "r": "taragawa"
+     },
+     {
+      "n": "イムゲー",
+      "k": "いむげー",
+      "r": "imugee"
+     }
+    ]
    },
    "products": [
     {
@@ -9287,7 +9577,14 @@
     "web": "https://tango-kingdom.com/",
     "sample": false,
     "kana": "タンゴオウコクブルワリー",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "丹後王国",
+      "k": "たんごおうこく",
+      "r": "tangooukoku"
+     }
+    ]
    },
    "products": [
     {
@@ -9529,7 +9826,19 @@
     "web": "https://nakashimaya1823.jp/",
     "sample": false,
     "kana": "ナカシマヤシュゾウジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "寿",
+      "k": "ことぶき",
+      "r": "kotobuki"
+     },
+     {
+      "n": "中島屋",
+      "k": "なかしまや",
+      "r": "nakashimaya"
+     }
+    ]
    },
    "products": [
     {
@@ -10101,7 +10410,19 @@
     "web": "https://www.watanabesahei.co.jp/",
     "sample": false,
     "kana": "ワタナベサヘイショウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "日光誉",
+      "k": "にっこうほまれ",
+      "r": "nikkouhomare"
+     },
+     {
+      "n": "清開",
+      "k": "せいかい",
+      "r": "seikai"
+     }
+    ]
    },
    "products": [
     {
@@ -11143,7 +11464,15 @@
     "visit": "",
     "web": "https://www.baijuen.co.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "梅樹園",
+      "k": "ばいじゅえん",
+      "r": "baijuen"
+     }
+    ],
+    "kana": "バイジュエン"
    },
    "products": [
     {
@@ -11246,7 +11575,14 @@
     "web": "https://hakubanishiki.co.jp/",
     "sample": false,
     "kana": "ウスイショウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "白馬錦",
+      "k": "はくばにしき",
+      "r": "hakubanishiki"
+     }
+    ]
    },
    "products": [
     {
@@ -11579,7 +11915,14 @@
     "web": "https://kuroushi.co.jp/",
     "sample": false,
     "kana": "ナテシュゾウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "黒牛",
+      "k": "くろうし",
+      "r": "kuroushi"
+     }
+    ]
    },
    "products": [
     {
@@ -11987,7 +12330,19 @@
     "web": "https://ochiaishuzojyo.jp/",
     "sample": false,
     "kana": "オチアイシュゾウジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "鏡洲",
+      "k": "かがみず",
+      "r": "kagamizu"
+     },
+     {
+      "n": "ぴめんと",
+      "k": "ぴめんと",
+      "r": "pimento"
+     }
+    ]
    },
    "products": [
     {
@@ -12087,7 +12442,19 @@
     "web": "https://ume-hamada.co.jp/",
     "sample": false,
     "kana": "ハマダ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "HAMADA",
+      "k": "はまだ",
+      "r": "hamada"
+     },
+     {
+      "n": "CODO",
+      "k": "こど",
+      "r": "kodo"
+     }
+    ]
    },
    "products": [
     {
@@ -12681,7 +13048,24 @@
     "web": "https://www.kankyo-shuzo.co.jp/",
     "sample": false,
     "kana": "カンキョウシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "長春",
+      "k": "ちょうしゅん",
+      "r": "choushun"
+     },
+     {
+      "n": "名古屋正宗",
+      "k": "なごやまさむね",
+      "r": "nagoyamasamune"
+     },
+     {
+      "n": "いっこく",
+      "k": "いっこく",
+      "r": "ikkoku"
+     }
+    ]
    },
    "products": [
     {
@@ -13007,7 +13391,14 @@
     "web": "https://www.iwanoi.com/",
     "sample": false,
     "kana": "イワセシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "岩の井",
+      "k": "いわのい",
+      "r": "iwanoi"
+     }
+    ]
    },
    "products": [
     {
@@ -13853,7 +14244,19 @@
     "web": "http://www.tosa-kikusui.co.jp/",
     "sample": false,
     "kana": "キクスイシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "菊水",
+      "k": "きくすい",
+      "r": "kikusui"
+     },
+     {
+      "n": "ヨーグルトのお酒",
+      "k": "よーぐるとのおさけ",
+      "r": "yoogurutonoosake"
+     }
+    ]
    },
    "products": [
     {
@@ -14919,7 +15322,19 @@
     "web": "https://www.msb.co.jp/",
     "sample": false,
     "kana": "ミヤシタシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "極聖",
+      "k": "きわみひじり",
+      "r": "kiwamihijiri"
+     },
+     {
+      "n": "独歩",
+      "k": "どっぽ",
+      "r": "doppo"
+     }
+    ]
    },
    "products": [
     {
@@ -15933,7 +16348,24 @@
     "web": "https://e-kenjou.com/",
     "sample": false,
     "kana": "ケンジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "梟",
+      "k": "ふくろう",
+      "r": "fukurou"
+     },
+     {
+      "n": "こふくろう",
+      "k": "こふくろう",
+      "r": "kofukurou"
+     },
+     {
+      "n": "GUFO",
+      "k": "ぐふぉ",
+      "r": "gufo"
+     }
+    ]
    },
    "products": [
     {
@@ -16283,7 +16715,14 @@
     "web": "https://furusawa.co.jp/",
     "sample": false,
     "kana": "フルサワシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "澤正宗",
+      "k": "さわまさむね",
+      "r": "sawamasamune"
+     }
+    ]
    },
    "products": [
     {
@@ -16504,7 +16943,19 @@
     "web": "https://www.takasagoshuzo.com/",
     "sample": false,
     "kana": "タカサゴシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "国士無双",
+      "k": "こくしむそう",
+      "r": "kokushimusou"
+     },
+     {
+      "n": "旭神威",
+      "k": "あさひかむい",
+      "r": "asahikamui"
+     }
+    ]
    },
    "products": [
     {
@@ -16981,7 +17432,14 @@
     "web": "https://kochisake.com/",
     "sample": false,
     "kana": "コウチシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "仁淀川",
+      "k": "によどがわ",
+      "r": "niyodogawa"
+     }
+    ]
    },
    "products": [
     {
@@ -17490,7 +17948,15 @@
     "visit": "",
     "web": "http://akamineshuzou.co.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "どっとん",
+      "k": "どっとん",
+      "r": "dotton"
+     }
+    ],
+    "kana": "アカミネシュゾウジョウ"
    },
    "products": [
     {
@@ -17660,7 +18126,14 @@
     "web": "https://ohishi-shuzohjyo.jp/",
     "sample": false,
     "kana": "オオイシシュゾウジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "大石",
+      "k": "おおいし",
+      "r": "ooishi"
+     }
+    ]
    },
    "products": [
     {
@@ -17727,7 +18200,24 @@
     "web": "https://www.yamato1.com/",
     "sample": false,
     "kana": "ヤマトイチシュゾウモト",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "牧場の夢",
+      "k": "ぼくじょうのゆめ",
+      "r": "bokujounoyume"
+     },
+     {
+      "n": "川の神",
+      "k": "かわのかみ",
+      "r": "kawanokami"
+     },
+     {
+      "n": "球磨川",
+      "k": "くまがわ",
+      "r": "kumagawa"
+     }
+    ]
    },
    "products": [
     {
@@ -17939,7 +18429,19 @@
     "web": "https://www.kunimare.co.jp/",
     "sample": false,
     "kana": "クニマレシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "国稀",
+      "k": "くにまれ",
+      "r": "kunimare"
+     },
+     {
+      "n": "泰蔵",
+      "k": "たいぞう",
+      "r": "taizou"
+     }
+    ]
    },
    "products": [
     {
@@ -18279,7 +18781,14 @@
     "web": "http://www.satsuma.co.jp/",
     "sample": false,
     "kana": "サツマシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "白波",
+      "k": "しらなみ",
+      "r": "shiranami"
+     }
+    ]
    },
    "products": [
     {
@@ -18415,7 +18924,19 @@
     "web": "https://zuikan.jp/",
     "sample": false,
     "kana": "ヤマオカシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "瑞冠",
+      "k": "ずいかん",
+      "r": "zuikan"
+     },
+     {
+      "n": "いい風",
+      "k": "いいかぜ",
+      "r": "iikaze"
+     }
+    ]
    },
    "products": [
     {
@@ -18656,7 +19177,20 @@
     "visit": "",
     "web": "https://okutamba.co.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "奥丹波",
+      "k": "おくたんば",
+      "r": "okutanba"
+     },
+     {
+      "n": "ぴちか",
+      "k": "ぴちか",
+      "r": "pichika"
+     }
+    ],
+    "kana": "ヤマナシュゾウ"
    },
    "products": [
     {
@@ -18724,7 +19258,14 @@
     "web": "https://wakamiyasyuzou-kyoto.com/",
     "sample": false,
     "kana": "ワカミヤシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "綾小町",
+      "k": "あやこまち",
+      "r": "ayakomachi"
+     }
+    ]
    },
    "products": [
     {
@@ -20332,7 +20873,14 @@
     "web": "https://benichu.net/",
     "sample": false,
     "kana": "ワカサミカタビバレッジ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "BENICHU",
+      "k": "べにちゅう",
+      "r": "benichuu"
+     }
+    ]
    },
    "products": [
     {
@@ -20543,7 +21091,14 @@
     "web": "https://syuugetu.jp/",
     "sample": false,
     "kana": "カリバイチシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "秀月",
+      "k": "しゅうげつ",
+      "r": "shuugetsu"
+     }
+    ]
    },
    "products": [
     {
@@ -21440,7 +21995,24 @@
     "web": "https://www.omoyashuzo.com/",
     "sample": false,
     "kana": "オモイエシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "OMOYA GIN",
+      "k": "おもやじん",
+      "r": "omoyajin"
+     },
+     {
+      "n": "ちんぐ",
+      "k": "ちんぐ",
+      "r": "chingu"
+     },
+     {
+      "n": "確蔵",
+      "k": "かくぞう",
+      "r": "kakuzou"
+     }
+    ]
    },
    "products": [
     {
@@ -21591,7 +22163,14 @@
     "web": "https://www.izumi-syuzou.co.jp/",
     "sample": false,
     "kana": "イズミシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "赤鶴",
+      "k": "あかつる",
+      "r": "akatsuru"
+     }
+    ]
    },
    "products": [
     {
@@ -21938,7 +22517,14 @@
     "web": "https://hatsusakurashuzo.com/",
     "sample": false,
     "kana": "ハツサクラシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "般若湯",
+      "k": "はんにゃとう",
+      "r": "hannyatou"
+     }
+    ]
    },
    "products": [
     {
@@ -22222,7 +22808,14 @@
     "sample": false,
     "kana": "オギジョウリュウジョ",
     "supType": "メーカー",
-    "nameFix": true
+    "nameFix": true,
+    "brands": [
+     {
+      "n": "OGIGIN",
+      "k": "おぎじん",
+      "r": "ogijin"
+     }
+    ]
    },
    "products": [
     {
@@ -22286,7 +22879,14 @@
     "web": "https://www.matsushitashuzo.com/",
     "sample": false,
     "kana": "マツシタジョウゾウジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "最古蔵",
+      "k": "さいこぐら",
+      "r": "saikogura"
+     }
+    ]
    },
    "products": [
     {
@@ -22390,7 +22990,15 @@
     "visit": "",
     "web": "https://kamihei-shuzo.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "遠野小町",
+      "k": "とおのこまち",
+      "r": "toonokomachi"
+     }
+    ],
+    "kana": "カミヘイシュゾウ"
    },
    "products": [
     {
@@ -22790,7 +23398,14 @@
     "web": "https://joyo-shuzo.co.jp/",
     "sample": false,
     "kana": "ジョウヨウシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "城陽",
+      "k": "じょうよう",
+      "r": "jouyou"
+     }
+    ]
    },
    "products": [
     {
@@ -23656,7 +24271,14 @@
     "web": "https://wakamusume.com",
     "sample": false,
     "kana": "シンタニシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "わかむすめ",
+      "k": "わかむすめ",
+      "r": "wakamusume"
+     }
+    ]
    },
    "products": [
     {
@@ -23731,7 +24353,14 @@
     "web": "https://shinzato-shuzo.co.jp/",
     "sample": false,
     "kana": "シンザトシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "琉球GOLD",
+      "k": "りゅうきゅうごーるど",
+      "r": "ryuukyuugoorudo"
+     }
+    ]
    },
    "products": [
     {
@@ -23794,7 +24423,24 @@
     "web": "https://www.shop-fukano.jp/",
     "sample": false,
     "kana": "フカノシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "彩葉",
+      "k": "いろは",
+      "r": "iroha"
+     },
+     {
+      "n": "誉の露",
+      "k": "ほまれのつゆ",
+      "r": "homarenotsuyu"
+     },
+     {
+      "n": "埋蔵金",
+      "k": "まいぞうきん",
+      "r": "maizoukin"
+     }
+    ]
    },
    "products": [
     {
@@ -24393,7 +25039,19 @@
     "web": "https://minakuchi-shuzo.jp/",
     "sample": false,
     "kana": "ミナクチシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "道後",
+      "k": "どうご",
+      "r": "dougo"
+     },
+     {
+      "n": "仁喜多津",
+      "k": "にぎたつ",
+      "r": "nigitatsu"
+     }
+    ]
    },
    "products": [
     {
@@ -24992,7 +25650,24 @@
     "web": "https://onikoroshi.co.jp/",
     "sample": false,
     "kana": "キヨスサクラシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "鬼ころし",
+      "k": "おにころし",
+      "r": "onikoroshi"
+     },
+     {
+      "n": "キヨス",
+      "k": "きよす",
+      "r": "kiyosu"
+     },
+     {
+      "n": "清須",
+      "k": "きよす",
+      "r": "kiyosu"
+     }
+    ]
    },
    "products": [
     {
@@ -25364,8 +26039,15 @@
     "visit": "",
     "web": "https://kiyosato-shochu.com/",
     "sample": false,
-    "kana": "キヨシサトショウチュウジョウゾウジョ",
-    "supType": "メーカー"
+    "kana": "キヨサトショウチュウジョウゾウショ",
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "清里",
+      "k": "きよさと",
+      "r": "kiyosato"
+     }
+    ]
    },
    "products": [
     {
@@ -25468,7 +26150,19 @@
     "web": "https://nishiyoshida.jp/",
     "sample": false,
     "kana": "ニシヨシダシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "TSUKUSHI",
+      "k": "つくし",
+      "r": "tsukushi"
+     },
+     {
+      "n": "金太郎",
+      "k": "きんたろう",
+      "r": "kintarou"
+     }
+    ]
    },
    "products": [
     {
@@ -25710,8 +26404,15 @@
     "visit": "",
     "web": "https://www.chikumanishiki.com/",
     "sample": false,
-    "kana": "チクマニシキ",
-    "supType": "メーカー"
+    "kana": "チクマニシキシュゾウ",
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "千曲錦",
+      "k": "ちくまにしき",
+      "r": "chikumanishiki"
+     }
+    ]
    },
    "products": [
     {
@@ -25813,7 +26514,14 @@
     "web": "http://www.sentoku.com/",
     "sample": false,
     "kana": "セントクシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "千徳",
+      "k": "せんとく",
+      "r": "sentoku"
+     }
+    ]
    },
    "products": [
     {
@@ -26384,7 +27092,24 @@
     "sample": false,
     "kana": "サガラシュゾウ",
     "supType": "メーカー",
-    "nameFix": true
+    "nameFix": true,
+    "brands": [
+     {
+      "n": "三毳山",
+      "k": "みかもやま",
+      "r": "mikamoyama"
+     },
+     {
+      "n": "東照",
+      "k": "とうしょう",
+      "r": "toushou"
+     },
+     {
+      "n": "朝日榮",
+      "k": "あさひさかえ",
+      "r": "asahisakae"
+     }
+    ]
    },
    "products": [
     {
@@ -26587,7 +27312,14 @@
     "web": "https://www.zaoshuzo.com/",
     "sample": false,
     "kana": "ザオウシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "蔵王",
+      "k": "ざおう",
+      "r": "zaou"
+     }
+    ]
    },
    "products": [
     {
@@ -26684,8 +27416,25 @@
     "visit": "",
     "web": "https://ookuboshuzo.com/",
     "sample": false,
-    "kana": "フトクボシュゾウ",
-    "supType": "メーカー"
+    "kana": "オオクボシュゾウ",
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "華奴",
+      "k": "はなやっこ",
+      "r": "hanayakko"
+     },
+     {
+      "n": "侍士の門",
+      "k": "さむらいのもん",
+      "r": "samurainomon"
+     },
+     {
+      "n": "太久保",
+      "k": "おおくぼ",
+      "r": "ookubo"
+     }
+    ]
    },
    "products": [
     {
@@ -26895,7 +27644,14 @@
     "web": "https://www.ohta-shuzou.co.jp/",
     "sample": false,
     "kana": "オオタシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "道灌",
+      "k": "どうかん",
+      "r": "doukan"
+     }
+    ]
    },
    "products": [
     {
@@ -27178,7 +27934,19 @@
     "web": "https://www.takenotsuyu.com/",
     "sample": false,
     "kana": "タケノツユ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "白露垂珠",
+      "k": "はくろすいしゅ",
+      "r": "hakurosuishu"
+     },
+     {
+      "n": "竹の露",
+      "k": "たけのつゆ",
+      "r": "takenotsuyu"
+     }
+    ]
    },
    "products": [
     {
@@ -27918,7 +28686,14 @@
     "web": "http://www.shirouo.jp",
     "sample": false,
     "kana": "ナカムラシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "宝船",
+      "k": "たからぶね",
+      "r": "takarabune"
+     }
+    ]
    },
    "products": [
     {
@@ -28247,7 +29022,19 @@
     "web": "https://yamaturu.com/",
     "sample": false,
     "kana": "ナカモトシュゾウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "山鶴",
+      "k": "やまつる",
+      "r": "yamatsuru"
+     },
+     {
+      "n": "長屋王",
+      "k": "ながやおう",
+      "r": "nagayaou"
+     }
+    ]
    },
    "products": [
     {
@@ -28386,7 +29173,19 @@
     "web": "https://satoake.jp/",
     "sample": false,
     "kana": "マチダシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "里の曙",
+      "k": "さとのあけぼの",
+      "r": "satonoakebono"
+     },
+     {
+      "n": "龍郷",
+      "k": "たつごう",
+      "r": "tatsugou"
+     }
+    ]
    },
    "products": [
     {
@@ -28707,7 +29506,19 @@
     "web": "http://www.obasute.co.jp/",
     "sample": false,
     "kana": "ナガノメイジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "姨捨正宗",
+      "k": "おばすてまさむね",
+      "r": "obasutemasamune"
+     },
+     {
+      "n": "キセキレイ",
+      "k": "きせきれい",
+      "r": "kisekirei"
+     }
+    ]
    },
    "products": [
     {
@@ -28879,7 +29690,14 @@
     "web": "https://harunomine.com/",
     "sample": false,
     "kana": "タナカシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "春乃峰",
+      "k": "はるのみね",
+      "r": "harunomine"
+     }
+    ]
    },
    "products": [
     {
@@ -29047,7 +29865,19 @@
     "web": "https://www.tokumasamune.com/",
     "sample": false,
     "kana": "ハギワラシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "徳正宗",
+      "k": "とくまさむね",
+      "r": "tokumasamune"
+     },
+     {
+      "n": "萩原",
+      "k": "はぎわら",
+      "r": "hagiwara"
+     }
+    ]
    },
    "products": [
     {
@@ -29281,7 +30111,19 @@
     "web": "http://www.hakuroshuzo.co.jp/",
     "sample": false,
     "kana": "ハクロシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "柏露",
+      "k": "はくろ",
+      "r": "hakuro"
+     },
+     {
+      "n": "朱鷺の舞",
+      "k": "ときのまい",
+      "r": "tokinomai"
+     }
+    ]
    },
    "products": [
     {
@@ -29430,7 +30272,19 @@
     "web": "https://www.shirakane.jp/",
     "sample": false,
     "kana": "シロガネシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "白金乃露",
+      "k": "しらかねのつゆ",
+      "r": "shirakanenotsuyu"
+     },
+     {
+      "n": "石蔵",
+      "k": "いしぐら",
+      "r": "ishigura"
+     }
+    ]
    },
    "products": [
     {
@@ -29747,7 +30601,14 @@
     "web": "https://yaesen.com/",
     "sample": false,
     "kana": "ヤエセンシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "八重泉",
+      "k": "やえせん",
+      "r": "yaesen"
+     }
+    ]
    },
    "products": [
     {
@@ -29819,7 +30680,14 @@
     "web": "https://houmeishu.jp/",
     "sample": false,
     "kana": "ハッタホウメイシュホ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "保命酒",
+      "k": "ほうめいしゅ",
+      "r": "houmeishu"
+     }
+    ]
    },
    "products": [
     {
@@ -30074,7 +30942,14 @@
     "web": "https://www.himeizumi.co.jp/",
     "sample": false,
     "kana": "ヒメイズミシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "御幣",
+      "k": "ごへい",
+      "r": "gohei"
+     }
+    ]
    },
    "products": [
     {
@@ -30229,7 +31104,19 @@
     "web": "https://www.naebasan.com/",
     "sample": false,
     "kana": "ナエバシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "醸す森",
+      "k": "かもすもり",
+      "r": "kamosumori"
+     },
+     {
+      "n": "苗場山",
+      "k": "なえばさん",
+      "r": "naebasan"
+     }
+    ]
    },
    "products": [
     {
@@ -30804,7 +31691,14 @@
     "web": "https://fuji-takasago.com/",
     "sample": false,
     "kana": "フジタカサゴシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "高砂",
+      "k": "たかさご",
+      "r": "takasago"
+     }
+    ]
    },
    "products": [
     {
@@ -35434,7 +36328,24 @@
     "web": "https://fukudashuzo.com/",
     "sample": false,
     "kana": "フクダシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "山河",
+      "k": "さんが",
+      "r": "sanga"
+     },
+     {
+      "n": "はなてばこ",
+      "k": "はなてばこ",
+      "r": "hanatebako"
+     },
+     {
+      "n": "樽御輿",
+      "k": "たるみこし",
+      "r": "tarumikoshi"
+     }
+    ]
    },
    "products": [
     {
@@ -35755,7 +36666,20 @@
     "visit": "",
     "web": "https://www.musashino-asahara.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "琵琶のささ浪",
+      "k": "びわのささなみ",
+      "r": "biwanosasanami"
+     },
+     {
+      "n": "武蔵野",
+      "k": "むさしの",
+      "r": "musashino"
+     }
+    ],
+    "kana": "アサハラシュゾウ"
    },
    "products": [
     {
@@ -35829,7 +36753,14 @@
     "web": "https://www.meimon.co.jp/",
     "sample": false,
     "kana": "メイモンサカイ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "ブラッドオレンジ梅酒",
+      "k": "ぶらっどおれんじうめしゅ",
+      "r": "buraddoorenjiumeshu"
+     }
+    ]
    },
    "products": [
     {
@@ -35932,7 +36863,19 @@
     "web": "https://meirishurui.com/",
     "sample": false,
     "kana": "メイリシュルイ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "TAKAZO",
+      "k": "たかぞう",
+      "r": "takazou"
+     },
+     {
+      "n": "百年梅酒",
+      "k": "ひゃくねんうめしゅ",
+      "r": "hyakunen'umeshu"
+     }
+    ]
    },
    "products": [
     {
@@ -36272,7 +37215,14 @@
     "web": "https://www.mohodori.shop/",
     "sample": false,
     "kana": "モホドリジョウリュウケンキュウジョ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "LOVEVADOS",
+      "k": "らぶばどす",
+      "r": "rabubadosu"
+     }
+    ]
    },
    "products": [
     {
@@ -36443,7 +37393,14 @@
     "web": "https://www.chomonkyo.com/",
     "sample": false,
     "kana": "オカザキシュゾウジョウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "長門峡",
+      "k": "ちょうもんきょう",
+      "r": "chomonkyo"
+     }
+    ]
    },
    "products": [
     {
@@ -36513,8 +37470,20 @@
     "visit": "",
     "web": "https://nakijinshuzo.jp/",
     "sample": false,
-    "kana": "ナキジンジンシュゾウ",
-    "supType": "メーカー"
+    "kana": "ナキジンシュゾウ",
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "美しき古里",
+      "k": "うつくしきふるさと",
+      "r": "utsukushikifurusato"
+     },
+     {
+      "n": "千年の響",
+      "k": "せんねんのひびき",
+      "r": "sennennohibiki"
+     }
+    ]
    },
    "products": [
     {
@@ -36580,7 +37549,19 @@
     "web": "https://housen-naminooto.com/",
     "sample": false,
     "kana": "ササキシュゾウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "浪の音",
+      "k": "なみのおと",
+      "r": "naminooto"
+     },
+     {
+      "n": "宝船",
+      "k": "たからぶね",
+      "r": "takarabune"
+     }
+    ]
    },
    "products": [
     {
@@ -36825,7 +37806,20 @@
     "visit": "",
     "web": "https://www.jyotokuya.com/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "宇佐ぼうず",
+      "k": "うさぼうず",
+      "r": "usabouzu"
+     },
+     {
+      "n": "JAPANESE MONKEY",
+      "k": "じゃぱにーずもんきー",
+      "r": "japaniizumonkii"
+     }
+    ],
+    "kana": "ジョウトクヤシュゾウジョウ"
    },
    "products": [
     {
@@ -37144,7 +38138,19 @@
     "web": "http://www.jin7.co.jp/",
     "sample": false,
     "kana": "オオヤマジンシチショウテン",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "JIN7",
+      "k": "じんせぶん",
+      "r": "jinsebun"
+     },
+     {
+      "n": "薩摩の誉",
+      "k": "さつまのほまれ",
+      "r": "satsumanohomare"
+     }
+    ]
    },
    "products": [
     {
@@ -37787,7 +38793,14 @@
     "web": "https://niseko-shuzo.com/",
     "sample": false,
     "kana": "ニセコシュゾウ",
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "二世古",
+      "k": "にせこ",
+      "r": "niseko"
+     }
+    ]
    },
    "products": [
     {
@@ -37856,7 +38869,14 @@
     "sample": false,
     "kana": "スズキシュゾウテン",
     "supType": "メーカー",
-    "nameFix": true
+    "nameFix": true,
+    "brands": [
+     {
+      "n": "秀よし",
+      "k": "ひでよし",
+      "r": "hideyoshi"
+     }
+    ]
    },
    "products": [
     {
@@ -38139,7 +39159,15 @@
     "visit": "",
     "web": "https://yuasa-winery.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "ほうか",
+      "k": "ほうか",
+      "r": "houka"
+     }
+    ],
+    "kana": "ワカヤマユアサワイナリー"
    },
    "products": [
     {
@@ -38671,7 +39699,25 @@
     "visit": "",
     "web": "https://www.hamadasyuzou.co.jp/",
     "sample": false,
-    "supType": "メーカー"
+    "supType": "メーカー",
+    "brands": [
+     {
+      "n": "だいやめ",
+      "k": "だいやめ",
+      "r": "daiyame"
+     },
+     {
+      "n": "赤兎馬",
+      "k": "せきとば",
+      "r": "sekitoba"
+     },
+     {
+      "n": "薩州魂",
+      "k": "さっしゅうだましい",
+      "r": "sasshuudamashii"
+     }
+    ],
+    "kana": "ハマダシュゾウ"
    },
    "products": [
     {

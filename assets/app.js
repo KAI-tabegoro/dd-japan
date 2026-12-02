@@ -362,6 +362,48 @@ function subOf(p){
   for(const x of g){ if(x.m&&c&&x.m.includes(c)) return x.k; if(x.n&&(!c||!x.m)&&x.n.some(w=>(p.name||"").includes(w))) return x.k; }
   return g[g.length-1].k;
 }
+/* ---------- 検索候補（2026/12/02） ---------- */
+// 読みの比較用：全角半角・大小文字をそろえ、カタカナ→ひらがな、濁点・半濁点と空白を取る（「へ」で「べに…」にも当たる）
+const yomiN=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).normalize("NFD").replace(/[\u3099\u309a\u309b\u309c]/g,"").replace(/[\s・･\-ー_]/g,"").normalize("NFC");
+const HIRA_ONLY=/^[\u3041-\u309f]+$/;
+function yHit(q,arr){ // 先頭一致は常に。途中一致は、ひらがな2文字以上か、漢字・英字を含むとき
+  let best=0; for(const x of arr){ const n=yomiN(x); if(!n) continue; if(n.startsWith(q)) return 2; if((q.length>=2||!HIRA_ONLY.test(q))&&n.includes(q)) best=1; } return best;
+}
+let SG={items:[],i:-1};
+const sgBrew=b=>!b?"":(lang==="ja"||lang==="zh"||lang==="zht"?bshort(b):(b.nameEn||bshort(b)));
+function buildSugg(raw){
+  const q=yomiN(raw); if(!q) return [];
+  const brs=DB.breweries.map(b=>({b,h:yHit(q,[bshort(b),b.name,b.nameEn,b.kana])})).filter(x=>x.h).sort((a,c)=>c.h-a.h).slice(0,5);
+  const seen=new Set(), bds=[];
+  DB.breweries.forEach(b=>(b.brands||[]).forEach(x=>{ const h=yHit(q,[x.n,x.k,x.r]); const key=x.n+"|"+b.id; if(h&&!seen.has(key)&&DB.products.some(p=>p.breweryId===b.id&&(p.name||"").includes(x.n))){ seen.add(key); bds.push({x,b,h}); } }));
+  bds.sort((a,c)=>c.h-a.h);
+  let pds=(q.length>=2||!HIRA_ONLY.test(q))?DB.products.map(p=>({p,h:yHit(q,[p.name,p.nameEn])})).filter(x=>x.h).sort((a,c)=>c.h-a.h).slice(0,6):[];
+  // 読みで銘柄に当たったときは、その銘柄のお酒も候補に出す
+  if(pds.length<6&&q.length>=2){ const have=new Set(pds.map(x=>x.p.id)); for(const {x,b} of bds){ for(const p of DB.products){ if(pds.length>=6) break; if(p.breweryId===b.id&&(p.name||"").includes(x.n)&&!have.has(p.id)){ have.add(p.id); pds.push({p,h:1}); } } } }
+  const out=[];
+  if(brs.length) out.push({head:T("酒蔵・蒸溜所","Breweries")},...brs.map(({b})=>({t:"b",id:b.id,label:bname(b),sub:prefName(b.pref)})));
+  if(bds.length) out.push({head:T("銘柄","Brands")},...bds.slice(0,6).map(({x,b})=>({t:"k",id:x.n,label:lang==="ja"||lang==="zh"||lang==="zht"||/^[\x20-\x7e]+$/.test(x.n)?x.n:(x.r.charAt(0).toUpperCase()+x.r.slice(1)+"（"+x.n+"）"),sub:sgBrew(b)})));
+  if(pds.length) out.push({head:T("お酒","Drinks")},...pds.map(({p})=>({t:"p",id:p.id,label:pname(p),sub:sgBrew(brewOf(p.breweryId))})));
+  return out;
+}
+function renderSugg(){
+  const box=document.getElementById("sugg"), qi=document.getElementById("q"); if(!box||!qi) return;
+  const items=buildSugg(qi.value); SG={items:items.filter(x=>!x.head),i:-1};
+  if(!items.length||document.activeElement!==qi){ box.hidden=true; box.innerHTML=""; qi.setAttribute("aria-expanded","false"); return; }
+  let n=0; box.innerHTML=items.map(x=>x.head?`<div class="sg-h">${esc(x.head)}</div>`:`<button type="button" class="sg-i" role="option" data-sg="${n++}" data-sgt="${x.t}"><span>${esc(x.label)}</span><small>${esc(x.sub||"")}</small></button>`).join("");
+  box.hidden=false; qi.setAttribute("aria-expanded","true");
+}
+function hideSugg(){ const box=document.getElementById("sugg"); if(box){ box.hidden=true; box.innerHTML=""; } SG={items:[],i:-1}; const qi=document.getElementById("q"); if(qi) qi.setAttribute("aria-expanded","false"); }
+function pickSugg(k){
+  const x=SG.items[k]; if(!x) return; hideSugg();
+  if(x.t==="b") openBrewery(x.id);
+  else if(x.t==="p") openProduct(x.id);
+  else { st.q=x.id; $("#q").value=x.id; renderProducts(); }
+}
+function moveSugg(d){
+  const btns=[...document.querySelectorAll("#sugg .sg-i")]; if(!btns.length) return false;
+  SG.i=(SG.i+d+btns.length)%btns.length; btns.forEach((b,j)=>b.classList.toggle("on",j===SG.i)); btns[SG.i].scrollIntoView({block:"nearest"}); return true;
+}
 function filtered(ignoreSub){
   const q=st.q.trim().toLowerCase();
   let list=DB.products.filter(p=>{
@@ -369,7 +411,10 @@ function filtered(ignoreSub){
     if(st.type&&p.type!==st.type) return false;
     if(st.sub&&!ignoreSub&&subOf(p)!==st.sub) return false;
     if(st.region&&regionOf(b?.pref)!==st.region) return false;
-    if(q){ const hay=[p.name,p.nameEn,p.nameZh,p.cls,p.material,p.food,p.desc,(p.tags||[]).join(" "),b?.name,bshort(b),b?.nameEn,b?.pref,PREF_EN[prefKey(b?.pref)]].join(" ").normalize("NFKC").toLowerCase(); if(!hay.includes(q.normalize("NFKC"))) return false; }
+    if(q){ const hay=[p.name,p.nameEn,p.nameZh,p.cls,p.material,p.food,p.desc,(p.tags||[]).join(" "),b?.name,bshort(b),b?.nameEn,b?.pref,PREF_EN[prefKey(b?.pref)]].join(" ").normalize("NFKC").toLowerCase(); if(!hay.includes(q.normalize("NFKC"))){
+      // ひらがな・カタカナ・ローマ字の読みでも探す（酒蔵の読み、商品名に入っている銘柄の読み）
+      const qn=yomiN(q), rd=[b?.kana,...(b?.brands||[]).filter(x=>(p.name||"").includes(x.n)).flatMap(x=>[x.k,x.r])].map(yomiN).filter(Boolean);
+      if(!qn||!rd.some(t=>qn.length>=2?t.includes(qn):t.startsWith(qn))) return false; } }
     return true;
   });
   const s=st.sort;
@@ -979,6 +1024,8 @@ function applyQuery(){
 
 /* ---------- イベント ---------- */
 document.addEventListener("click",e=>{
+  const sg=e.target.closest("[data-sg]"); if(sg){ e.preventDefault(); pickSugg(+sg.dataset.sg); return; }
+  if(!e.target.closest("#sugg")&&e.target.id!=="q") hideSugg();
   const c=e.target.closest("[data-type]"); if(c){ e.preventDefault(); location.href="products.html?type="+encodeURIComponent(c.dataset.type); return; }
   const r=e.target.closest("[data-region]"); if(r){ e.preventDefault(); location.href="products.html?region="+encodeURIComponent(r.dataset.region); return; }
   const pr=e.target.closest("[data-preset]"); if(pr){ Object.assign(prefOf(st.ftype),TPRESETS[st.ftype][+pr.dataset.preset].v); st.touched=true; renderFinderControls(); renderMap(); renderProducts(); return; }
@@ -991,7 +1038,7 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("input",e=>{
   if(e.target.dataset.ax){ prefOf(st.ftype)[e.target.dataset.ax]=+e.target.value; st.touched=true; renderMap(); renderProducts(); }
-  if(e.target.id==="q"){ st.q=e.target.value; renderProducts(); }
+  if(e.target.id==="q"){ st.q=e.target.value; renderProducts(); renderSugg(); }
 });
 $("#fType").addEventListener("change",e=>{ st.type=e.target.value; st.sub=""; renderCats(); renderProducts(); });
 { const mb=document.getElementById("moreBtn"); if(mb) mb.addEventListener("click",()=>{ st.limit=(st.limit||60)+60; renderProducts(); }); }
@@ -1010,6 +1057,19 @@ LANGS.forEach(l=>{ const b=document.getElementById("lang-"+l); if(b) b.addEventL
 if(PAGE==="admin"&&typeof XLSX==="undefined"){ $("#drop").insertAdjacentHTML("beforeend",`<small style="color:var(--err)">${"Excel読込ライブラリを読み込めませんでした。ページを再読み込みしてください。"}</small>`); }
 applyQuery(); loadData().then(()=>{ renderAll(); if(location.hash==="#foods"){ const f=document.getElementById("foods"); f&&f.scrollIntoView(); } if(location.hash==="#search"){ const q=document.getElementById("q"); q&&q.focus(); } });
 window.__kura={parseWorkbook,DB:()=>DB,PUB:()=>PUB,DRAFT:()=>DRAFT,buildExport};
+/* 検索候補のキーボード操作・フォーカス（2026/12/02） */
+{ const qi=document.getElementById("q");
+  if(qi&&document.getElementById("sugg")){
+    qi.setAttribute("autocomplete","off"); qi.setAttribute("role","combobox"); qi.setAttribute("aria-controls","sugg"); qi.setAttribute("aria-expanded","false");
+    qi.addEventListener("focus",renderSugg);
+    qi.addEventListener("keydown",e=>{
+      if(e.isComposing) return;
+      if(e.key==="ArrowDown"){ if(moveSugg(1)) e.preventDefault(); }
+      else if(e.key==="ArrowUp"){ if(moveSugg(-1)) e.preventDefault(); }
+      else if(e.key==="Enter"){ if(SG.i>=0){ e.preventDefault(); pickSugg(SG.i); } else hideSugg(); }
+      else if(e.key==="Escape") hideSugg();
+    });
+  } }
 })();
 
 // トップ画像のスライド（2026/11/18）：日本酒→焼酎→泡盛→ウイスキー→ジン→ビール→ワイン→梅酒
